@@ -7,7 +7,7 @@ Desktop app that answers one question: if you had bought this stock on one date 
 
 ![Main window with the inputs on the left and the results on the right](Assets/screenshot.png)
 
-I built it for the HCI & GUI Programming module during my exchange semester at Griffith College Dublin (November 2026). It was graded 85%.
+I built it for the HCI & GUI Programming module during my exchange semester at Griffith College Dublin (November 2026).
 
 ## How it works
 
